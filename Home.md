@@ -5,7 +5,7 @@ Team Members
 | --- | --- | --- |
 | Joshua Eastgaard | jeastgaa | jeastgaard | 
 | Kaitlyn Stark | kstark | kstark1 |
-| | sruduke | sruduke |
+| Sophia Ruduke | sruduke | sruduke |
 | | bfiogbe | bafiogbe |
 
 Agendas
