@@ -1,8 +1,9 @@
-Present Team Members:
+### Present Team Members: <br/>
 * 
 *
 *
 *
 
-Key Take-aways
+### Key Take-aways: <br/>
+*
 
