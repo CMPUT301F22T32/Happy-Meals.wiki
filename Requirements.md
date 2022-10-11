@@ -2,7 +2,7 @@
 [Backlog Documentation](https://github.com/CMPUT301F22T32/Happy-Meals/wiki/Product-Backlog)
 | Component | Completed? |
 | --- | --- |
-| Ingredient Storage | No |
+| [Ingredient Storage](https://github.com/CMPUT301F22T32/Happy-Meals/wiki/Ingredient-Storage-Requirements) | No |
 | Recipes | No |
 | Meal Plan | No |
 | Shopping List | No |
