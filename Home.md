@@ -18,3 +18,6 @@ Meeting Minutes
 * [Project Backlog](https://github.com/orgs/CMPUT301F22T32/projects/1)
 
 ## Project Requirements: [All Requirements](https://github.com/CMPUT301F22T32/Happy-Meals/wiki/Requirements)
+
+## Third-Party Links
+* <Add here>
