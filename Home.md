@@ -10,7 +10,7 @@ Team Members
 
 Meeting Minutes
 * [October 6, 2022 5:00 PM](https://github.com/CMPUT301F22T32/Happy-Meals/wiki/Meeting-Minutes-October-6,-2022)
-* [October 11, 2022 5:00 PM](https://github.com/CMPUT301F22T32/Happy-Meals/wiki/Agenda-October-11,-2022)
+* [October 11, 2022 5:00 PM](https://github.com/CMPUT301F22T32/Happy-Meals/wiki/Meeting-Minutes-October-11,-2022)
 
 
 
