@@ -1,3 +1,4 @@
+# Table of User Stories
 | ID | User Story | Story Points | Risk Level |
 | --- | --- | --- | --- |
 | 1 | As a meal planner, I want to add an ingredient, with a brief description, best before date, location, amount, unit, and ingredient category. | 1 | Low |
@@ -22,3 +23,16 @@
 | 20 | As a meal planner, I want to note that I have picked up an ingredient on the shopping list. | 2 | Medium |
 | 21 | As a meal planner, I want to add ingredients I have picked up to my ingredient storage, reminding me to complete details like location, actual amount, and unit. | 3 | High |
 
+# User Stories completed by halfway Checkpoint
+* ID 1
+* ID 2
+* ID 3
+* ID 4
+* ID 5
+* ID 7
+* ID 8
+* ID 9
+* ID 10
+* ID 11
+* ID 12
+* ID 13
