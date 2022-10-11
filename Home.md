@@ -20,4 +20,4 @@ Meeting Minutes
 ## Project Requirements: [All Requirements](https://github.com/CMPUT301F22T32/Happy-Meals/wiki/Requirements)
 
 ## Third-Party Links
-* <Add here>
+* _Add here_
