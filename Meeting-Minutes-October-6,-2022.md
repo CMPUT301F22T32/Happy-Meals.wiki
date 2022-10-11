@@ -29,5 +29,5 @@
 * Software for User Interface
 * Make key takeaways from Tuesday, Oct 4
 * CRC Cards in the lab on Tuesday
-* Using `Mockups` for user interface and storyboard sequences 
+* Using `Mockplus` for user interface and storyboard sequences 
 
