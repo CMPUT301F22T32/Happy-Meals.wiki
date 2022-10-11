@@ -1,7 +1,7 @@
 # Table of User Stories
 ### [Timeline Goals](https://github.com/CMPUT301F22T32/Happy-Meals/wiki/Milestone-Goals) --- [Proposed Additional Features](https://github.com/CMPUT301F22T32/Happy-Meals/wiki/Proposed-Additional-Features) --- [Requirements](https://github.com/CMPUT301F22T32/Happy-Meals/wiki/Requirements)
-| ID | User Story | Story Points | Risk Level |
-| --- | --- | --- | --- |
+| ID | User Story | Story Points | Risk Level | Completed? | Validated? |
+| --- | --- | --- | --- | --- | --- |
 | [1](https://github.com/CMPUT301F22T32/Happy-Meals/issues/3) | As a meal planner, I want to add an ingredient, with a brief description, best before date, location, amount, unit, and ingredient category. | 1 | Low |
 | 2 | As a meal planner, I want to view an ingredient and its details. | 1 | Low |
 | 3 | As a meal planner, I want to edit the details of an ingredient. | 1 | Low |
