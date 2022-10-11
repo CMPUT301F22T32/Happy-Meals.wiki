@@ -9,8 +9,9 @@ Team Members
 | | bfiogbe | bafiogbe |
 
 Meeting Minutes
-* [October 6, 2022 5:00 PM](https://github.com/CMPUT301F22T32/Happy-Meals/wiki/Meeting-Minutes-October-6,-2022)
-* [October 11, 2022 5:00 PM](https://github.com/CMPUT301F22T32/Happy-Meals/wiki/Meeting-Minutes-October-11,-2022)
+* [October 4<sup>th</sup>, 2022 5:00 PM](https://github.com/CMPUT301F22T32/Happy-Meals/wiki/Meeting-Minutes-October-4,-2022)
+* [October 6<sup>th</sup>, 2022 5:00 PM](https://github.com/CMPUT301F22T32/Happy-Meals/wiki/Meeting-Minutes-October-6,-2022)
+* [October 11<sup>th</sup>, 2022 5:00 PM](https://github.com/CMPUT301F22T32/Happy-Meals/wiki/Meeting-Minutes-October-11,-2022)
 
 Project Part 2
 * [Product Backlog](https://github.com/CMPUT301F22T32/Happy-Meals/wiki/Product-Backlog)
