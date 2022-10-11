@@ -8,3 +8,5 @@
 * Lab 6 Activity (JUnit and TDD in Android, Javadoc) (1-1.5 hrs)
 * Standup (15-20 minutes)
 * Discuss naming/style conventions
+* Talk about backlog priorities, issues, risk, and how we want to organize entering and committing issues.
+    * Documentation of issues on the wiki.
