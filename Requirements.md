@@ -3,6 +3,6 @@
 | Component | Completed? |
 | --- | --- |
 | [Ingredient Storage](https://github.com/CMPUT301F22T32/Happy-Meals/wiki/Ingredient-Storage-Requirements) | No |
-| Recipes | No |
+| [Recipes](https://github.com/CMPUT301F22T32/Happy-Meals/wiki/Recipes-Requirements) | No |
 | Meal Plan | No |
 | Shopping List | No |
