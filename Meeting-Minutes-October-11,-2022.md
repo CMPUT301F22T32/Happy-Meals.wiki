@@ -10,3 +10,4 @@
 * Discuss naming/style conventions
 * Talk about backlog priorities, issues, risk, and how we want to organize entering and committing issues.
     * Documentation of issues on the wiki.
+    * Link User stories to requirements, which can be linked to issues.
