@@ -4,5 +4,5 @@
 | --- | --- |
 | [Ingredient Storage](https://github.com/CMPUT301F22T32/Happy-Meals/wiki/Ingredient-Storage-Requirements) | No |
 | [Recipes](https://github.com/CMPUT301F22T32/Happy-Meals/wiki/Recipes-Requirements) | No |
-| Meal Plan | No |
+| [Meal Plan](https://github.com/CMPUT301F22T32/Happy-Meals/wiki/Meal-Plan-Requirements) | No |
 | Shopping List | No |
