@@ -1,6 +1,6 @@
 
-# Timeline and Goals ](https://github.com/CMPUT301F22T32/Happy-Meals/wiki/Product-Backlog)
-[ Backlog Documentation
+# Timeline and Goals 
+[ Backlog Documentation](https://github.com/CMPUT301F22T32/Happy-Meals/wiki/Product-Backlog)
 | ID | Projected Completion Date | Completed? | Completion Date |
 | --- | --- | --- | --- |
 | [ID 1](https://github.com/CMPUT301F22T32/Happy-Meals/issues/3) |
