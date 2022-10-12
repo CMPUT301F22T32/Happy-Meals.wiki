@@ -30,3 +30,18 @@
 **Sophia**
 * Added takeaway from the meetings
 * Planning on helping with CRC Cards
+
+## Summary
+* Camel Case for Java, snake_case for Views
+* Documentation styling was covered.
+* Each person will get a storyboard category to focus on.
+
+## Goals:
+* Start on the CRC Cards
+* Start the Story Boards
+* Going to create a template for Story Boards
+    * Fragments will be dialogs
+    * Views will show details
+* Add CRC and Storyboards to issues
+* Add a login screen to issues
+* Create Project Milestone
