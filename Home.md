@@ -6,7 +6,7 @@ Team Members
 | Joshua Eastgaard | jeastgaa | jeastgaard | 
 | Kaitlyn Stark | kstark | kstark1 |
 | Sophia Ruduke | sruduke | sruduke |
-| Brandon Fiogb | bfiogbe | bafiogbe |
+| Brandon Fiogbe | bfiogbe | bafiogbe |
 
 Meeting Minutes
 * [October 4<sup>th</sup>, 2022 5:00 PM](https://github.com/CMPUT301F22T32/Happy-Meals/wiki/Meeting-Minutes-October-4,-2022)
