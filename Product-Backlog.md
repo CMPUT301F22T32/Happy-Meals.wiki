@@ -24,6 +24,8 @@
 | 20 | As a meal planner, I want to note that I have picked up an ingredient on the shopping list. | 2 | Medium |
 | 21 | As a meal planner, I want to add ingredients I have picked up to my ingredient storage, reminding me to complete details like location, actual amount, and unit. | 3 | High |
 
+Risk is based off anything involving editing the database
+
 # User Stories completed by halfway Checkpoint
 * ID 1
 * ID 2
