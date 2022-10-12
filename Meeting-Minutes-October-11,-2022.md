@@ -1,8 +1,5 @@
 ### Date: October 11, 2022 @5:00 PM<br/>
-### Location: Lab <br/>
-
-### Previous Agenda:
-
+### Location: In Person (LAB) <br/>
 
 ### Today's Agenda:
 * Lab 6 Activity (JUnit and TDD in Android, Javadoc) (1-1.5 hrs)
@@ -12,3 +9,24 @@
     * Documentation of issues on the wiki.
     * Link User stories to requirements, which can be linked to issues.
     * Should we move tests to separate pages for each test?
+
+
+### Meeting Minutes:
+
+**Joshua**
+* Created project in the Happy Meals repository and populated backlogs
+* Created templates on Github Wiki for Requirements and Backlog documentation
+* Created draw.io file for Story Boards
+
+**Kaitlyn**:
+* Populated backlogs with story points and risk level
+    * Risk level was assigned by necessity.
+* Starting CRC Cards
+
+**Brandon**
+* Looked over the project, with Java and Github
+* Helping with Story Boards
+
+**Sophia**
+* Added takeaway from the meetings
+* Planning on helping with CRC Cards
