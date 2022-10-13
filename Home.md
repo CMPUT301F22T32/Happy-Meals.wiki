@@ -21,3 +21,4 @@ Meeting Minutes
 
 ## Project Requirements: [All Requirements](https://github.com/CMPUT301F22T32/Happy-Meals/wiki/Requirements)
 
+## Goals and Timeline: [Link](https://github.com/CMPUT301F22T32/Happy-Meals/wiki/Milestone-Goals)
