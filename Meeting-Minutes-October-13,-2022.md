@@ -6,6 +6,7 @@
     * Should we navigate to the ingredients on the press?
     * Pop up another dialog?
 * Discuss making a logo for the app.
+* Should we move the group chat/meetings over to slack?
 
 ### Meeting Minutes:
 **Kaitlyn**
