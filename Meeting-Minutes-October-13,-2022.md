@@ -10,16 +10,21 @@
 
 ### Meeting Minutes:
 **Kaitlyn**
-* ...
+* Worked on CRC cards
+* Worked on storyboard
 
 **Josh**
 * Created Branchs for Login Issues.
-
+* Worked on Story Boards
+* Gone over CRC
 **Sophia**
-* ...
+* Gone over CRC
+* Worked on story boards
 
 **Brandon**
-* ...
+* Worked on CRC
+* Worked on Story Boards
 ***
 
 ### Key Take-aways: <br/>
+* Getting everything done for project part 2 submission.
