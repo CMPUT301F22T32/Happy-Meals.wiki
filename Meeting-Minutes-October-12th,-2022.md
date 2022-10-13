@@ -4,16 +4,19 @@
 ## Agenda
 * Assign a person to work on the [app header](https://github.com/CMPUT301F22T32/Happy-Meals/issues/26).
 ### Meeting Minutes:
-Kaitlyn
+**Kaitlyn**
 * Waiting for the templates to be done
     * Working on ingredient template
-Josh
+
+**Josh**
 * Updated git wiki
 * Created issues for CRC, Story Board, app title, login page
 * Started work on the storyboards
-Sophia
+
+**Sophia**
 * Working on the templates and layouts for Story Board
-Brandon
+
+**Brandon**
 * Started working on CRC
     * Filled in the shopping list and meal plan
 ***
