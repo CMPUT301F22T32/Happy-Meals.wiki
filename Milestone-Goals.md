@@ -1,5 +1,6 @@
 
 # Timeline and Goals 
+## Stories to be completed by the Half-way checkpoint
 [ Backlog Documentation](https://github.com/CMPUT301F22T32/Happy-Meals/wiki/Product-Backlog)
 | ID | Projected Completion Date | Completed? | Completion Date |
 | --- | --- | --- | --- |
