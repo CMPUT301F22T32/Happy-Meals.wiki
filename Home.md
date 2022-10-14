@@ -23,6 +23,7 @@ Meeting Minutes
 Last Edited: Oct 14, 2022 9:35 AM
 * [Product Backlog Part 2 Submission](https://github.com/CMPUT301F22T32/Happy-Meals/wiki/Part-2-Backlog-Submission)
 * [CRC Crards](https://github.com/CMPUT301F22T32/Happy-Meals/wiki/CRC-Cards)
+* [Storyboard and Mockup](https://github.com/CMPUT301F22T32/Happy-Meals/wiki/Storyboard-and-mockup)
 
 ## Project Requirements: [All Requirements](https://github.com/CMPUT301F22T32/Happy-Meals/wiki/Requirements)
 
