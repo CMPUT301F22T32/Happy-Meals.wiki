@@ -19,6 +19,10 @@ Meeting Minutes
 * [Documentation](https://github.com/CMPUT301F22T32/Happy-Meals/wiki/Product-Backlog)
 * [Project Backlog](https://github.com/orgs/CMPUT301F22T32/projects/1)
 
+## Project Part 2 Submission
+Last Edited: Oct 14, 2022 9:00 AM
+* [Product Backlog (Wiki Page)](https://github.com/CMPUT301F22T32/Happy-Meals/wiki/Product-Backlog)
+
 ## Project Requirements: [All Requirements](https://github.com/CMPUT301F22T32/Happy-Meals/wiki/Requirements)
 
 ## Goals and Timeline: [Link](https://github.com/CMPUT301F22T32/Happy-Meals/wiki/Milestone-Goals)
