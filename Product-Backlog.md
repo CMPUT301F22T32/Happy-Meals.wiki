@@ -24,3 +24,5 @@
 | [US 04.04.01](https://github.com/CMPUT301F22T32/Happy-Meals/issues/21) | As a meal planner, I want to note that I have picked up an ingredient on the shopping list. | 3 | Medium |
 | [US 04.05.01](https://github.com/CMPUT301F22T32/Happy-Meals/issues/22) | As a meal planner, I want to add ingredients I have picked up to my ingredient storage, reminding me to complete details like location, actual amount, and unit. | 3 | Medium |
 
+Number of Story Points were based on estimated time to complete and complexity of task.
+Risk Level was based on how much the task will interact with other tasks and how much it will interact with the saved data. 
