@@ -20,9 +20,8 @@ Meeting Minutes
 * [Project Backlog](https://github.com/orgs/CMPUT301F22T32/projects/1)
 
 ## Project Part 2 Submission
-Last Edited: Oct 14, 2022 9:00 AM
-* [Product Backlog (Wiki Page)](https://github.com/CMPUT301F22T32/Happy-Meals/wiki/Product-Backlog)
-* [Stories to be complete for half-way checkpoint](https://github.com/CMPUT301F22T32/Happy-Meals/wiki/Milestone-Goals)
+Last Edited: Oct 14, 2022 9:35 AM
+* [Product Backlog Part 2 Submission](https://github.com/CMPUT301F22T32/Happy-Meals/wiki/Part-2-Backlog-Submission)
 * [CRC Crards](https://github.com/CMPUT301F22T32/Happy-Meals/wiki/CRC-Cards)
 
 ## Project Requirements: [All Requirements](https://github.com/CMPUT301F22T32/Happy-Meals/wiki/Requirements)
