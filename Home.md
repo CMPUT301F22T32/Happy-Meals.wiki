@@ -29,3 +29,5 @@ Project Part 2 files Last Edited: Oct 14, 2022 12:48 PM
 ## Project Requirements: [All Requirements](https://github.com/CMPUT301F22T32/Happy-Meals/wiki/Requirements)
 
 ## Goals and Timeline: [Link](https://github.com/CMPUT301F22T32/Happy-Meals/wiki/Milestone-Goals)
+
+## [Design Documents](https://github.com/CMPUT301F22T32/Happy-Meals/wiki/Design-Documents)
