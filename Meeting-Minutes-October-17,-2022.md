@@ -3,6 +3,9 @@
 
 ## Agenda
 * Database Structure
+* More Styling:
+    * Alphabetical Ordered Methods
+    * 1 space between (){}<>, etc.
 
 ### Meeting Minutes:
 **Kaitlyn**
