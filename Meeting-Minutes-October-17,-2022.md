@@ -12,7 +12,8 @@
 * ...
 
 **Josh**
-* ...
+* Added design documentation page
+* Still waiting on response from client about adding authentication to application
 
 **Sophia**
 * ...
