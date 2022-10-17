@@ -1,5 +1,5 @@
-# October 17<sup>th</sup>, 2022 @ <br/>
-## Location: <br/>
+# October 17<sup>th</sup>, 2022 @ 5pm<br/>
+## Location: Discord<br/>
 
 ## Agenda
 * Database Structure
@@ -8,6 +8,7 @@
 * More Styling:
     * Alphabetical Ordered Methods
     * 1 space between (){}<>, etc.
+* Talk about the agenda for the in-person meeting tomorrow.
 
 ### Meeting Minutes:
 **Kaitlyn**
@@ -15,7 +16,7 @@
 
 **Josh**
 * Added design documentation page
-* Still waiting on response from client about adding authentication to application
+* Still waiting on a response from the client about adding authentication to application
 
 **Sophia**
 * ...
