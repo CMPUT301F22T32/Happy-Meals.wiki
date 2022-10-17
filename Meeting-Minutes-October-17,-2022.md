@@ -16,7 +16,7 @@
 
 **Josh**
 * Added design documentation page
-* Still waiting on a response from the client about adding authentication to application
+* Still waiting on a response from the client about adding authentication to the application
 
 **Sophia**
 * ...
@@ -26,4 +26,9 @@
 ***
 
 ### Key Take-aways: <br/>
-*...
+* Decided on coding style
+* Approved temporarry data architecture.
+* Formulated meeting agenda for next meeting:
+    * Go over storyboard
+    * Talk about how the app should be designed
+    * Assign Issues.
