@@ -3,6 +3,8 @@
 
 ## Agenda
 * Database Structure
+    * Key values
+         * Could be IP address until Authentication is approved, where it can then be a userID.
 * More Styling:
     * Alphabetical Ordered Methods
     * 1 space between (){}<>, etc.
