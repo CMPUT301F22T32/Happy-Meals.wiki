@@ -2,7 +2,8 @@
 ## Location: Lab<br/>
 
 ## Agenda
-* Intent Testing (15 min)
+* Intent Testing (1 hr)
+* standup (15 min)
 
 ### Meeting Minutes:
 **Kaitlyn**
