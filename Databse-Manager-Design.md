@@ -9,6 +9,7 @@
 ## Class Design(s):
 
 ### **DatabaseManager.java**
+This class will be in charge of all Firebase Database Interactions
 |**Global Variables**| Description |
 | --- | --- |
 | private Collection collection | The collection is fetched based on the Device's Physical IP Address. |
