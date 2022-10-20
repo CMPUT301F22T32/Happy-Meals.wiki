@@ -33,3 +33,4 @@ Project Part 2 files Last Edited: Oct 14, 2022 12:48 PM
 ## Goals and Timeline: [Link](https://github.com/CMPUT301F22T32/Happy-Meals/wiki/Milestone-Goals)
 
 ## [Design Documents](https://github.com/CMPUT301F22T32/Happy-Meals/wiki/Design-Documents)
+## [Firebase](https://console.firebase.google.com/project/happy-meals-301/overview)
