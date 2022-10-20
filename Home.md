@@ -20,6 +20,7 @@ Meeting Minutes
 ## Backlog:
 * [Documentation](https://github.com/CMPUT301F22T32/Happy-Meals/wiki/Product-Backlog)
 * [Project Backlog](https://github.com/orgs/CMPUT301F22T32/projects/1)
+    * [Half-way Point Backlog](https://github.com/orgs/CMPUT301F22T32/projects/1/views/5)
 
 ## Project Part 2 Submission
 Project Part 2 files Last Edited: Oct 14, 2022 12:48 PM
