@@ -17,4 +17,6 @@
 ***
 
 ### Key Take-aways: <br/>
-* 
+* Amount of ingredients can be defined through a drop-down menu.
+* Self-assign issues to start working on.
+* 5pm daily scrum meet time decided.
