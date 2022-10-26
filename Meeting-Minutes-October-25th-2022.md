@@ -24,10 +24,12 @@
     * View Ingredient list, delete ingredient - Kaitlyn
     * Add ingredient - Sophia 
     * View Recipe list - Brandon
-    * Add Recipe - Josh
+    * Database objects - Josh
 * Remember to assign yourself to the User story you are working on
 * Add to the UML table as the portion is complete
 * Email prof asking about log in functionality
 * When you work on an issue, create a branch put pull requests as soon as possible
 * Every issue gets its own branch
 * Same view for viewing and editing
+* Every activity should be launched with result
+* 
