@@ -38,3 +38,4 @@
     * Every module should not be dependent on DB
     * eg. DB gets a recipe and sends it to a recipe class, the DB does not make a new recipe
     * Can also pass object parameters (will need to do less work in the DB class)
+    * Everything gets stored in the database, but the database class should not directly modify information
