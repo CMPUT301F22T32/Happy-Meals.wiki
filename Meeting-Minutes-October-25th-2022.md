@@ -33,3 +33,8 @@
 * Same view for viewing and editing
 * Every activity should be launched with result
 * Define constants/enums with location and category
+* TA recommends breaking up the database interaction class into multiple classes
+    * DB Class just gets from DB and inserts object into DB
+    * Every module should not be dependent on DB
+    * eg. DB gets a recipe and sends it to a recipe class, the DB does not make a new recipe
+    * Can also pass object parameters (will need to do less work in the DB class)
