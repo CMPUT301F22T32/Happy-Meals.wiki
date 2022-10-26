@@ -32,4 +32,4 @@
 * Every issue gets its own branch
 * Same view for viewing and editing
 * Every activity should be launched with result
-* 
+* Define constants/enums with location and category
