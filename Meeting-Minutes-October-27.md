@@ -1,4 +1,4 @@
-# October 24<sup>th</sup>, 2022 @ 5pm<br/>
+# October 27<sup>th</sup>, 2022 @ 5pm<br/>
 ## Location: Discord<br/>
 
 ## Agenda
