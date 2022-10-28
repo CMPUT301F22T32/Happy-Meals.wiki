@@ -2,8 +2,6 @@
 ## Location: Discord<br/>
 
 ## Agenda
-* Talk about assigning more tickets to the half-way point milestone.
-* Schedule demos to reintegrate pull-requests.
 
 ### Meeting Minutes:
 ***
