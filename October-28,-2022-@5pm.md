@@ -12,4 +12,3 @@
     * Added javadocs for ingredient storage (javadoc generation does not work)
 
 ### Key Take-aways: <br/>
-* Get started on Meal Plan front end -> Kaitlyn
