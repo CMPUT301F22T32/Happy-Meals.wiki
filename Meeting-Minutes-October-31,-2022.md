@@ -10,18 +10,25 @@
 
 ### Meeting Minutes:
 **Kaitlyn**
-* ....
+* Javadocs implemented in the ingredients storage class, are unable to generate properly. 
+* Working on comments for the pull request.
 
 **Josh**
-* ...
+* Will create integration ticket.
+* Finished database manager implementation.
+* Updated git.
 
 **Sophia**
-* ...
+* Working on adding ingredients view.
+* Working on deleting ingredients view.
+* Made two fragment classes
+    * Input validation
+    * Modify confirmation, can use as seen fit for a design. Takes 4 parameters. Modular.
 
 **Brandon**
-* ...
+* 
 
 ***
 
 ### Key Take-aways: <br/>
-* ...
+* Spinner should have a valid initial value.
