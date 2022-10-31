@@ -10,12 +10,16 @@
 ### Meeting Minutes:
 **Kaitlyn**
 * ....
+
 **Josh**
 * ...
+
 **Sophia**
 * ...
+
 **Brandon**
 * ...
+
 ***
 
 ### Key Take-aways: <br/>
