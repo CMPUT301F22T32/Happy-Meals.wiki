@@ -19,6 +19,7 @@
 
 ### Meeting Minutes:
 **Kaitlyn**
+* Ingredient storage is merged into branch
 
 **Josh**
 
