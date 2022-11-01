@@ -1,4 +1,4 @@
-# November 11<sup>th</sup>, 2022 @ 5pm<br/>
+# November 1<sup>th</sup>, 2022 @ 5pm<br/>
 ## Location: Lab + Discord<br/>
 
 ## Agenda
@@ -28,4 +28,10 @@
 ***
 
 ### Key Take-aways: <br/>
-*
+* Comments were too long on the story board.
+* Break the story board into parts: have one image for the overall story board, then break the other ones up into components (one for ingredient storage, one for recipes, one for shopping list, etc.)
+* Prepare for the presentation of the prototype for the lab after reading week; possibly make slides for the demo (Max 5 minutes)
+* Unit tests should have at least one test for each function. Consider all scenarios when designing the tests. 
+* Try to resolve gradle.xml so we can generate JavaDocs.
+* Create subtasks to say we've made changes/resolved the product backlog and OO analysis in the feedback for part 2. Associate an issue with the subtask.
+* We are also getting marked on __Relative quality__ -- quality of work relative to the other group our TA is marking. 
