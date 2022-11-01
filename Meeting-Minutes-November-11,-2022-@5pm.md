@@ -8,8 +8,6 @@
 * Integrate the parts that are complete into the main branch
 * Assign what to work on for the half-way check point
     * User stories that still need to be complete (as indicated in project part 2)
-        * Remove MealPlan and Shopping list user stories
-        * replace these user stories with sorting ingredients and recipes
     * Requirements for half-way submission:
         * javadocs
         * Intent testing
