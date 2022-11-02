@@ -30,7 +30,7 @@ Meeting Minutes
 ## Project Part 3 Submissions
 * UML Class diagram
 * CRC Cards
-* Product Backlog
+* [Half-way Point Backlog](https://github.com/orgs/CMPUT301F22T32/projects/1/views/5)
 * Storyboard and Mockups
 * Team sprint planning and review: Please see meeting minutes October 17 to __
 
