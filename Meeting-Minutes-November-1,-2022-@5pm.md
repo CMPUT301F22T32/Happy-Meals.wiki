@@ -34,4 +34,14 @@
 * Unit tests should have at least one test for each function. Consider all scenarios when designing the tests. 
 * Try to resolve gradle.xml so we can generate JavaDocs.
 * Create subtasks to say we've made changes/resolved the product backlog and OO analysis in the feedback for part 2. Associate an issue with the subtask.
-* We are also getting marked on __Relative quality__ -- quality of work relative to the other group our TA is marking. 
+* We are also getting marked on __Relative quality__ -- quality of work relative to the other group our TA is marking.
+* UML and CRC cards should reflect
+* Group CRC cards together and UML Classes together
+* Demo create presentation
+* For intent testing, there is a built in android studio tool 
+* Mockup comments  
+    * modules are mockups
+    * remove some information (easier to mark)
+    * break up (easier to follow)
+    * Make arrows same colors
+    * update mockups based on current version of application
