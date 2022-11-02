@@ -1,5 +1,5 @@
 # October 24<sup>th</sup>, 2022 @ 5pm<br/>
-## Location: Discord<br/>
+## Location: Lab<br/>
 
 ## Agenda
 * GitHub Actions (1 hr)
