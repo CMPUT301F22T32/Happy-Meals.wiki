@@ -27,6 +27,13 @@ Meeting Minutes
 * [Project Backlog](https://github.com/orgs/CMPUT301F22T32/projects/1)
     * [Half-way Point Backlog](https://github.com/orgs/CMPUT301F22T32/projects/1/views/5)
 
+## Project Part 3 Submissions
+* UML Class diagram
+* CRC Cards
+* Product Backlog
+* Storyboard and Mockups
+* Team sprint planning and review: Please see meeting minutes October 17 to __
+
 ## Project Part 2 Submission
 Project Part 2 files Last Edited: Oct 14, 2022 12:48 PM
 * [Product Backlog Part 2 Submission](https://github.com/CMPUT301F22T32/Happy-Meals/wiki/Part-2-Backlog-Submission)
