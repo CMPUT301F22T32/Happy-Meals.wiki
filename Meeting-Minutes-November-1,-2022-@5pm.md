@@ -46,3 +46,4 @@
     * Make arrows same colors
     * update mockups based on current version of application
 * Remember to include comments in addition to javadoc comments
+* Divide classes into different classes
