@@ -35,12 +35,6 @@ Meeting Minutes
 * Storyboard and Mockups
 * Team sprint planning and review: Please see meeting minutes October 17 to __
 
-## Project Part 2 Submission
-Project Part 2 files Last Edited: Oct 14, 2022 12:48 PM
-* [Product Backlog Part 2 Submission](https://github.com/CMPUT301F22T32/Happy-Meals/wiki/Part-2-Backlog-Submission)
-* [CRC Cards](https://github.com/CMPUT301F22T32/Happy-Meals/wiki/CRC-Cards)
-* [Storyboard and Mockup](https://github.com/CMPUT301F22T32/Happy-Meals/wiki/Storyboard-and-mockup)
-
 ## Project Requirements: [All Requirements](https://github.com/CMPUT301F22T32/Happy-Meals/wiki/Requirements)
 
 ## Goals and Timeline: [Link](https://github.com/CMPUT301F22T32/Happy-Meals/wiki/Milestone-Goals)
