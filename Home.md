@@ -33,7 +33,7 @@ Meeting Minutes
 * CRC Cards
 * [Half-way Point Backlog](https://github.com/orgs/CMPUT301F22T32/projects/1/views/5)
 * [Storyboards and Mockups](https://github.com/CMPUT301F22T32/Happy-Meals/wiki/Mockups-and-Storyboards)
-* Team sprint planning and review: Please see meeting minutes October 17 to __
+* Team sprint planning and review: Please see meeting minutes
 
 ## Project Requirements: [All Requirements](https://github.com/CMPUT301F22T32/Happy-Meals/wiki/Requirements)
 
