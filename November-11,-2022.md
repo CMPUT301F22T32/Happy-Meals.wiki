@@ -1,0 +1,20 @@
+# November 11<sup>th</sup>, 2022 @ 5pm<br/>
+## Location: Lab<br/>
+
+## Agenda
+* Lab demo (6 min)
+* Watch other group's lab demo (6 min)
+* Group stand-up (estimated 20 min)
+* Discuss which parts of meal plans is needed to start making the shopping list portion of the app
+
+### Meeting Minutes:
+**Kaitlyn**
+
+**Sophia**
+
+**Brandon**
+
+***
+
+### Key Take-aways: <br/>
+* 
