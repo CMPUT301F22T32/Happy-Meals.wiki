@@ -21,3 +21,5 @@
 * one person talks and another person does the demo
 * for motivation state what the motivation is then the summary and what is implemented
 * improve the user interface, make the home screen designed
+* need to be able to add a new recipe from meal plan and a new ingredient from recipe
+* should implement authentication
