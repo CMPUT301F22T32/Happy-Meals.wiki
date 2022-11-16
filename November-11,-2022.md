@@ -17,4 +17,7 @@
 ***
 
 ### Key Take-aways: <br/>
-* 
+* For presentation:
+* one person talks and another person does the demo
+* for motivation state what the motivation is then the summary and what is implemented
+* improve the user interface, make the home screen designed
