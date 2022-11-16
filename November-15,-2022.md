@@ -35,4 +35,8 @@
 * implement search feature -> optional
 * for final demo, have some information pre-populated
 Comments:
-* 
+* Mockups need to have actions + what the action is for on __every__ arrow (pressing for adding a new ingredient).
+* All of the mockups should be in the storyboard; they should be as detailed as the mockups.
+* UI needs to be nicer and more intuitive.
+* Meetings should have __Retrospective / Sprint Review__: what was your task and what you have accomplished.
+* Change UI to be cuter.
