@@ -1,4 +1,4 @@
-# November 11<sup>th</sup>, 2022 @ 5pm<br/>
+# November 15<sup>th</sup>, 2022 @ 5pm<br/>
 ## Location: Lab<br/>
 
 ## Agenda
