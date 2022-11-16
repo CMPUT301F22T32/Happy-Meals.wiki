@@ -25,7 +25,7 @@
 * improve the user interface, make the home screen designed
 * need to be able to add a new recipe from meal plan and a new ingredient from recipe
 * should implement authentication
-* Plan: Sophia -> Clean up recipes view
+* Plan: Sophia -> Clean up recipes view, refactor MealPlan, finish ShoppingList
 * Brandon: user authentication
 * Kaitlyn: Add a date picker to ingredient, work on meal planner
 * nothing should be shared between the different users
