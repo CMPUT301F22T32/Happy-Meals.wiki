@@ -18,11 +18,21 @@
 
 ### Key Take-aways: <br/>
 * For presentation:
+* say why we named then program what we did
 * one person talks and another person does the demo
 * for motivation state what the motivation is then the summary and what is implemented
+* will be asked questions/answers after the final presentation
 * improve the user interface, make the home screen designed
 * need to be able to add a new recipe from meal plan and a new ingredient from recipe
 * should implement authentication
 * Plan: Sophia -> Clean up recipes view
 * Brandon: user authentication
-* Kaitlyn: Add a date picker to ingredient, 
+* Kaitlyn: Add a date picker to ingredient, work on meal planner
+* nothing should be shared between the different users
+* create branches based on features or modules, not based on issues. Each branch can solve multiple issues
+* ceiling function (eg need 2.5 eggs, counts as 3 eggs used in the recipe)
+* when you are checking for .contains, need to override equals function
+* implement search feature -> optional
+* for final demo, have some information pre-populated
+Comments:
+* 
