@@ -33,8 +33,8 @@
 * ceiling function (eg need 2.5 eggs, counts as 3 eggs used in the recipe)
 * when you are checking for .contains, need to override equals function
 * implement search feature -> optional
-* for final demo, have some information pre-populated
-Comments:
+* for final demo, have some information pre-populated  
+__Comments:__
 * Mockups need to have actions + what the action is for on __every__ arrow (pressing for adding a new ingredient).
 * All of the mockups should be in the storyboard; they should be as detailed as the mockups.
 * UI needs to be nicer and more intuitive.
