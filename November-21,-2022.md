@@ -13,20 +13,24 @@
 * Put in the date picker for the ingredient class.
 * Got camera to work for android studio.
     * Having trouble with Image and firebase.
+* Want to get add image done ( database ).
 
 **Josh**
 * Created spinner get/delete for the application
-    * Interaction with the firestore.
+    * Interaction with the firestorm.
+* Start working on the stay login.
 
 **Sophia**
 * Front-end done for meal plan.
 * Getting the backend smooth for the meal plan.
 * Hoping to get testing done, link front-end and back-end.
+* Goal is to get meal plan done tonight.
 
 **Brandon**
 * Finished authentication class.
 * Font end design on a new branch.
 * Started working on the sorting.
+    * Want to get sorting finished for everything but the shopping list.
 
 ***
 
