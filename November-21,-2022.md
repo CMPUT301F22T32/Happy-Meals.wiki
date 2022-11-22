@@ -3,25 +3,33 @@
 
 ## Agenda
 * Discuss coding standards, it has not been kept as discussed and we need to talk about it again.
-    * Styling needs to be redone throughout the code
+    * Styling needs to be redone throughout the code.
     * Need to choose what we are going to do for styling going forward.
 * What do we have left, who is going to do it?
-    * Deadline for code is Friday
+    * Deadline for the code is Friday.
 
 ### Meeting Minutes:
 **Kaitlyn**
-* ...
+* Put in the date picker for the ingredient class.
+* Got camera to work for android studio.
+    * Having trouble with Image and firebase.
 
 **Josh**
-* ...
+* Created spinner get/delete for the application
+    * Interaction with the firestore.
 
 **Sophia**
-* ...
+* Front-end done for meal plan.
+* Getting the backend smooth for the meal plan.
+* Hoping to get testing done, link front-end and back-end.
 
 **Brandon**
-* ...
+* Finished authentication class.
+* Font end design on a new branch.
+* Started working on the sorting.
 
 ***
 
 ### Key Take-aways: <br/>
-* ...
+* Keeping with original styling.
+* Still good for Friday as a goal deadline for the code base.
