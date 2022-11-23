@@ -18,7 +18,7 @@
 - part 3 is almost fully marked. comments will be released the same way as part 2
     -  create sub tasks for issues
 - commit messages should mention which issue it is working on solving
-- Sophia: goal to get meal plan pr tonight
+- Sophia: goal to get meal plan
 - Kaitlyn: Pulling image from storage
 - Josh: work on Global recipe storage feature, fix deleting ingredients that are part of a recipe
-- Brandon: put logo when app starts
+- Brandon: put logo when app starts, work on UI
