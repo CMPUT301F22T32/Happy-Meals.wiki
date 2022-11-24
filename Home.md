@@ -23,6 +23,7 @@ Meeting Minutes
 * [November 1<sup>th</sup>, 2022 5:00 PM](https://github.com/CMPUT301F22T32/Happy-Meals/wiki/Meeting-Minutes-November-11,-2022-@5pm)
 * [November 3<sup>rd</sup>, 2022, 5:00 PM](https://github.com/CMPUT301F22T32/Happy-Meals/wiki/Meeting-Minutes-November-3,-2022)
 * [November 21<sup>th</sup>, 2022, 5:45 PM](https://github.com/CMPUT301F22T32/Happy-Meals/wiki/November-21,-2022)
+* [November 22<sup>nd</sup>, 2022, 5:00 PM](https://github.com/CMPUT301F22T32/Happy-Meals/wiki/Meeting-Minutes-Nov-22,-2022-@5-pm)
 
 ## Backlog:
 * [Documentation](https://github.com/CMPUT301F22T32/Happy-Meals/wiki/Product-Backlog)
