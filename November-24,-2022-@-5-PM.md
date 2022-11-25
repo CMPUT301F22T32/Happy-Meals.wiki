@@ -12,4 +12,6 @@
 * **Sophia** </br>
     * Demo of meal plan </br>
     * Planning PR for tonight </br>
+* **Josh** </br>
+    * Booking room for "hack-a-thon"
 * Meal plan scaling stored within the meal plan for each recipe  
