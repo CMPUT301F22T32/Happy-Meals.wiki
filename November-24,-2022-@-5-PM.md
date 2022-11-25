@@ -5,11 +5,11 @@
 * Check in for progress
 
 ### Meeting Minutes:
-**Kaitlyn** </br>
+* **Kaitlyn** </br>
     * Filtering ingredients that are missing recipes </br>
     * going to help with making java docs for shopping list and meal plan activities </br>
     * look into notifications outside of the app </br>
-**Sophia** </br>
+* **Sophia** </br>
     * Demo of meal plan </br>
     * Planning PR for tonight </br>
 * Meal plan scaling stored within the meal plan for each recipe  
