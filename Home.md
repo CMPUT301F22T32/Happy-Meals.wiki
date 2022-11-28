@@ -35,8 +35,8 @@ Meeting Minutes
 ## Project Part 4 Submissions
 * [UML Class diagram](https://github.com/CMPUT301F22T32/Happy-Meals/wiki/UML-Diagram)
 * [CRC Cards](https://github.com/CMPUT301F22T32/Happy-Meals/tree/master/doc/Final%20Images/CRC)
-* [Half-way Point Backlog](https://github.com/orgs/CMPUT301F22T32/projects/1/views/5)
-* [Storyboards and Mockups](https://github.com/CMPUT301F22T32/Happy-Meals/wiki/Mockups-and-Storyboards)
+* [Backlog](https://github.com/orgs/CMPUT301F22T32/projects/1)
+* [Storyboards and Mockups](https://github.com/CMPUT301F22T32/Happy-Meals/tree/master/doc/Final%20Images/Mockups)
 * Team sprint planning and review: Please see meeting minutes
 
 ## Project Requirements: [All Requirements](https://github.com/CMPUT301F22T32/Happy-Meals/wiki/Requirements)
